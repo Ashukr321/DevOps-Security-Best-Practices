@@ -6,6 +6,29 @@ import { site } from "@/lib/site";
 const MAX_LINKS = 6;
 const MIND_MAP = "diagrams/svg/mind-map";
 
+/** Hero banner, light/dark. Decorative: the H1 and description below carry its text. */
+function Banner() {
+  const light = "assets/banner-light.svg";
+  if (!getAssetPaths().includes(light)) return null;
+  const { width, height } = svgSize(light);
+  return (
+    <div aria-hidden className="overflow-hidden rounded-2xl shadow-sm ring-1 ring-neutral-200 dark:ring-neutral-800">
+      {(["light", "dark"] as const).map((theme) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          key={theme}
+          src={assetHref(`assets/banner-${theme}.svg`)}
+          alt=""
+          width={width}
+          height={height}
+          fetchPriority="high"
+          className={`h-auto w-full ${theme === "light" ? "block dark:hidden" : "hidden dark:block"}`}
+        />
+      ))}
+    </div>
+  );
+}
+
 /** Clickable mind map: <object> keeps the links inside the SVG working. */
 function MindMap() {
   const light = `${MIND_MAP}-light.svg`;
@@ -40,7 +63,8 @@ export default function Home() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
       <section>
-        <span className="inline-block rounded-full border border-neutral-200 bg-neutral-50 px-3 py-1 text-xs font-medium text-neutral-600 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300">
+        <Banner />
+        <span className="mt-8 inline-block rounded-full border border-neutral-200 bg-neutral-50 px-3 py-1 text-xs font-medium text-neutral-600 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300">
           {docs.length} topics · {categories.length} categories
         </span>
         <h1 className="mt-5 text-4xl font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">{site.name}</h1>

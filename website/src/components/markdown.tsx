@@ -21,7 +21,9 @@ function ThemedPicture({ node, file }: { node?: Element; file: string }) {
   const dark = darkSource ? resolveImage(file, String(darkSource.properties?.srcSet ?? "")) : undefined;
   const alt = String(img?.properties?.alt ?? "");
   const size = light.endsWith(".svg") ? svgSize(assetPath(light)) : undefined;
-  const style = size ? { minWidth: Math.round(size.width * DIAGRAM_MIN_SCALE), maxWidth: size.width } : undefined;
+  // diagrams keep a minimum width (labels stay readable) and scroll; other pictures just shrink
+  const isDiagram = light.startsWith("/content/diagrams/");
+  const style = size ? { minWidth: isDiagram ? Math.round(size.width * DIAGRAM_MIN_SCALE) : undefined, maxWidth: size.width } : undefined;
   const cls = "my-0 block h-auto w-full rounded-lg";
   return (
     <figure className="not-prose my-6 overflow-x-auto overscroll-x-contain">

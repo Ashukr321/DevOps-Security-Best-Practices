@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="bt bd">
+  <title id="bt">DevOps Security Best Practices</title>
+  <desc id="bd">Banner: a shield with a check mark next to the title, the tagline "Shift left. Shield right. Security as code.", a terminal card showing secrets scan, SAST and SCA, image signing and policy checks passing, and the pipeline stages Plan, Code, Build, Test, Release, Deploy, Operate, Monitor.</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#0b1a2e"/></linearGradient>
+    <radialGradient id="glow-dark" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#34d399" stop-opacity="0.35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sh-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <linearGradient id="tx-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+    <marker id="ah-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker>
+  </defs>
+  <rect width="1280" height="400" rx="24" fill="url(#bg-dark)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#grid-dark)" opacity="0.6"/>
+  <circle cx="250" cy="160" r="230" fill="url(#glow-dark)"/>
+  <circle cx="1040" cy="150" r="220" fill="url(#glow-dark)"/>
+  <g transform="translate(118 58) scale(0.36)">
+    <path d="M256 92 386 140v98c0 88-56 150-130 182-74-32-130-94-130-182v-98z" fill="url(#sh-dark)"/>
+    <path d="m196 258 44 44 82-88" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14">
+    <rect x="830" y="66" width="340" height="196" rx="14" fill="#0b1220" stroke="#1f3b4d"/>
+    <path d="M830 80a14 14 0 0 1 14-14h312a14 14 0 0 1 14 14v18H830z" fill="#111c2e"/>
+    <circle cx="850" cy="82" r="5" fill="#f87171"/><circle cx="868" cy="82" r="5" fill="#fbbf24"/><circle cx="886" cy="82" r="5" fill="#34d399"/>
+    <text x="852" y="122" fill="#64748b">$ <tspan fill="#cbd5e1">pipeline --secure</tspan></text>
+    <text x="852" y="150"><tspan fill="#34d399">✓</tspan> <tspan fill="#cbd5e1">secrets scan</tspan></text><text x="1150" y="150" text-anchor="end" fill="#67e8f9">0 leaks</text>
+    <text x="852" y="176"><tspan fill="#34d399">✓</tspan> <tspan fill="#cbd5e1">SAST + SCA</tspan></text><text x="1150" y="176" text-anchor="end" fill="#67e8f9">passed</text>
+    <text x="852" y="202"><tspan fill="#34d399">✓</tspan> <tspan fill="#cbd5e1">image signed</tspan></text><text x="1150" y="202" text-anchor="end" fill="#67e8f9">cosign</text>
+    <text x="852" y="228"><tspan fill="#34d399">✓</tspan> <tspan fill="#cbd5e1">policy check</tspan></text><text x="1150" y="228" text-anchor="end" fill="#67e8f9">allowed</text>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+    <rect x="320" y="70" width="168" height="28" rx="14" fill="#064e3b"/>
+    <text x="404" y="89" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1.5" fill="#a7f3d0">DEVSECOPS GUIDE</text>
+    <text x="318" y="160" font-size="54" font-weight="800" letter-spacing="-1" fill="#ffffff">DevOps Security</text>
+    <text x="318" y="218" font-size="54" font-weight="800" letter-spacing="-1" fill="url(#tx-dark)">Best Practices</text>
+    <text x="320" y="254" font-size="19" fill="#94a3b8">Shift left. Shield right. Security as code.</text>
+    <path d="M219 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/><path d="M357 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/><path d="M495 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/><path d="M633 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/><path d="M771 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/><path d="M909 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/><path d="M1047 318h12" stroke="#34d399" stroke-width="2" marker-end="url(#ah-dark)"/>
+    <g><rect x="98" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="118" cy="318" r="5" fill="#34d399"/><text x="165" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Plan</text></g>
+    <g><rect x="236" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="256" cy="318" r="5" fill="#22d3ee"/><text x="303" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Code</text></g>
+    <g><rect x="374" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="394" cy="318" r="5" fill="#34d399"/><text x="441" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Build</text></g>
+    <g><rect x="512" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="532" cy="318" r="5" fill="#22d3ee"/><text x="579" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Test</text></g>
+    <g><rect x="650" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="670" cy="318" r="5" fill="#34d399"/><text x="717" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Release</text></g>
+    <g><rect x="788" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="808" cy="318" r="5" fill="#22d3ee"/><text x="855" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Deploy</text></g>
+    <g><rect x="926" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="946" cy="318" r="5" fill="#34d399"/><text x="993" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Operate</text></g>
+    <g><rect x="1064" y="298" width="118" height="40" rx="20" fill="#0f172a" stroke="#1f3b4d"/><circle cx="1084" cy="318" r="5" fill="#22d3ee"/><text x="1131" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Monitor</text></g>
+  </g>
+</svg>

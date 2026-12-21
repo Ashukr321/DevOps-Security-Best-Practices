@@ -1,5 +1,10 @@
 # DevOps Security Best Practices
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="DevOps Security Best Practices. Shift left, shield right, security as code: Plan, Code, Build, Test, Release, Deploy, Operate, Monitor.">
+</picture>
+
 A practical guide to DevSecOps: the security practices to follow, how DevSecOps differs from DevOps, the tools used at each stage, key terminology, and interview questions.
 
 ## Contents
