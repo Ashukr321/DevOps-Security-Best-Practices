@@ -1,0 +1,10 @@
+# cycle: DevOps lifecycle
+# The "infinity loop" from docs/02-devops-vs-devsecops.md; Monitor leads back to Plan.
+Plan
+Code
+Build
+Test
+Release
+Deploy
+Operate
+Monitor

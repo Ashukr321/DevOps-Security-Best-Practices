@@ -1,0 +1,7 @@
+# architecture: DevOps Security Best Practices
+# Each line: Section: short summary -> site URL (source note in brackets)
+Security Best Practices: Practices across the lifecycle -> /docs/security-best-practices [docs/01-security-best-practices.md]
+DevOps vs DevSecOps: Differences and roadmap -> /docs/devops-vs-devsecops/what-is-devops [docs/02-devops-vs-devsecops.md]
+Tools and Technologies: Tools by stage, starter stack -> /docs/devsecops-tools-and-technologies [docs/03-devsecops-tools-and-technologies.md]
+Interview Questions: 150+ questions with answers -> /docs/interview-questions [docs/04-interview-questions.md]
+Key Terminologies: Glossary of terms and acronyms -> /docs/key-terminologies [docs/05-key-terminologies.md]
