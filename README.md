@@ -4,6 +4,11 @@ A practical guide to DevSecOps: the security practices to follow, how DevSecOps 
 
 ## Contents
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/svg/mind-map-dark.svg">
+  <img src="diagrams/svg/mind-map-light.svg" alt="Mind map of the guide: Security Best Practices, DevOps vs DevSecOps, Tools and Technologies, Interview Questions and Key Terminologies. Links to each are in the table below.">
+</picture>
+
 | # | Document | What's inside |
 |---|----------|---------------|
 | 1 | [Security Best Practices](docs/01-security-best-practices.md) | Practices across the lifecycle: culture, threat modeling, secure coding, SCM, secrets, CI/CD, supply chain, containers, Kubernetes, IaC, cloud, IAM, network, data, monitoring, compliance, metrics, checklist |
@@ -14,6 +19,14 @@ A practical guide to DevSecOps: the security practices to follow, how DevSecOps 
 
 ## DevSecOps in one picture
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/svg/devsecops-pipeline-dark.svg">
+  <img src="diagrams/svg/devsecops-pipeline-light.svg" alt="DevSecOps pipeline: Plan, Code, Build, Test, Release, Deploy, Operate, Monitor, with the main security activity at each stage.">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 ```
 Plan ──► Code ──► Build ──► Test ──► Release ──► Deploy ──► Operate ──► Monitor
  │        │        │         │         │           │           │           │
@@ -22,6 +35,12 @@ model    coding,  SCA       IAST      signing,    policy as   CSPM, WAF,  runtim
          secret   SBOM      API/fuzz  security    code,       patching    detection,
          scan     img scan            gates       secrets                 incident resp.
 ```
+
+</details>
+
+## Diagrams
+
+The diagrams are made with [Archify](https://github.com/tt-a1i/archify) (Apache-2.0; its [LICENSE](diagrams/svg/LICENSE) and [NOTICE](diagrams/svg/NOTICE) sit next to the SVGs). Their short text sources are in [diagrams/](diagrams); rebuild them with `node diagrams/build.mjs` (see the header of that script).
 
 ## License
 

@@ -15,9 +15,19 @@
 
 DevOps lifecycle (the "infinity loop"):
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/svg/devops-loop-dark.svg">
+  <img src="../diagrams/svg/devops-loop-light.svg" alt="DevOps lifecycle loop: Plan, Code, Build, Test, Release, Deploy, Operate, Monitor, then back to Plan.">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 ```
 Plan → Code → Build → Test → Release → Deploy → Operate → Monitor → (back to Plan)
 ```
+
+</details>
 
 ## What is DevSecOps?
 

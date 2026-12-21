@@ -1,0 +1,12 @@
+# lifecycle: DevSecOps in one picture
+# From README.md "DevSecOps in one picture". Each line: Stage: main security activity.
+# Archify caps the width, so sublabels keep the first activities; the full list stays
+# in the page's "Text version".
+Plan: Threat model
+Code: Secret scan
+Build: SAST, SCA, SBOM
+Test: DAST, IAST
+Release: Image signing
+Deploy: IaC scan
+Operate: CSPM, WAF
+Monitor: SIEM, runtime

@@ -1,0 +1,13 @@
+# Applies when building website/Dockerfile with the repo root as context.
+**/node_modules
+**/.next
+**/.git
+.git
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pdf
+**/*.log
+**/npm-debug.log*
+**/coverage
+**/.vercel
